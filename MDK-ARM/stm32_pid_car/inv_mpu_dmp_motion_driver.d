@@ -1,0 +1,11 @@
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ..\HARDWARE\MPU6050\eMPL\inv_mpu_dmp_motion_driver.c
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: D:\BaiduNetdiskDownload\ARM\ARMCC\Bin\..\include\stdio.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: D:\BaiduNetdiskDownload\ARM\ARMCC\Bin\..\include\stdint.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: D:\BaiduNetdiskDownload\ARM\ARMCC\Bin\..\include\stdlib.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: D:\BaiduNetdiskDownload\ARM\ARMCC\Bin\..\include\string.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: D:\BaiduNetdiskDownload\ARM\ARMCC\Bin\..\include\math.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ..\HARDWARE\MPU6050\eMPL\inv_mpu.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ../Core/Inc/stm32f1xx_it.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ..\HARDWARE\MPU6050\eMPL\inv_mpu_dmp_motion_driver.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ..\HARDWARE\MPU6050\eMPL\dmpKey.h
+stm32_pid_car\inv_mpu_dmp_motion_driver.o: ..\HARDWARE\MPU6050\eMPL\dmpmap.h
